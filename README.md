@@ -3,7 +3,7 @@
 
 # 🤍 Hi, I'm Negin
 
-### 🚀 AI Engineer & Backend Developer
+### 🚀 Backend | AI/ML Engineer
 
 A passionate Software Engineer with a strong foundation in computer science, architecture, and system design. While I started out in full-stack development, I've naturally gravitated toward AI engineering and backend systems. I love working on the infrastructure that makes smart models actually usable. Currently focusing on Machine Learning, LLMs, and building reliable backend architecture to run AI in production.
 
